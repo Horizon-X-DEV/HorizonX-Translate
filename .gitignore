@@ -1,0 +1,18 @@
+# Local development session logs
+session-ses_*.md
+session-ses_d553.md
+
+# Temporary and development artifacts
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Editor and tooling folders
+.vscode/
+.idea/
+node_modules/
